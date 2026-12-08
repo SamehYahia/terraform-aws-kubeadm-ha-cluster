@@ -1,0 +1,39 @@
+# Copy to terraform.tfvars and adjust. Every value below is optional and shown at its default
+# (see variables.tf).
+
+aws_region   = "us-east-1"
+project_name = "kubeadm-ha"
+environment  = "lab"
+
+# Leave empty to use the first three available AZs, or list exactly three.
+availability_zones = []
+
+vpc_cidr             = "10.0.0.0/16"
+public_subnet_cidrs  = ["10.0.0.0/24", "10.0.1.0/24", "10.0.2.0/24"]
+private_subnet_cidrs = ["10.0.16.0/20", "10.0.32.0/20", "10.0.48.0/20"]
+private_zone_name    = "k8s.internal"
+
+master_instance_type  = "t3.large"
+worker_instance_type  = "t3.large"
+haproxy_instance_type = "t3.small"
+
+master_root_volume_size  = 60
+worker_root_volume_size  = 80
+haproxy_root_volume_size = 20
+
+kubernetes_minor           = "v1.36"
+kubernetes_package_version = "" # e.g. "1.36.2-1.1"; empty = newest patch in kubernetes_minor
+calico_version             = "v3.32.0"
+pod_cidr                   = "192.168.0.0/16"
+service_cidr               = "10.96.0.0/12"
+
+alb_node_port     = 30080
+alb_ingress_cidrs = ["0.0.0.0/0"] # restrict to your IP range
+admin_api_cidrs   = []
+# acm_certificate_arn = "arn:aws:acm:us-east-1:123456789012:certificate/REPLACE_ME"
+
+deploy_demo_app                = true
+enable_alb_deletion_protection  = false
+enable_haproxy_auto_recovery   = true
+
+additional_tags = {}
