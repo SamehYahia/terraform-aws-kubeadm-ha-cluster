@@ -2,7 +2,7 @@
 
 > Production-inspired Kubernetes infrastructure deployed on AWS using **Terraform**, **kubeadm**, **containerd**, and **Calico**, featuring a multi-AZ control plane, private networking, HAProxy API endpoint, and an Application Load Balancer for application traffic.
 
-![Architecture](docs/ChatGPT%20Image%20Jul%2016,%202026,%2004_11_26%20PM.png)
+![Architecture](docs/architecture.png)
 
 ---
 
