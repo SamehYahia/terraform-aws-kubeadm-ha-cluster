@@ -1,0 +1,14 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfplan
+cluster.tfplan
+terraform.tfvars
+*.auto.tfvars
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
